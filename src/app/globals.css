@@ -1,26 +1,126 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-obsidian: #121216;
+  --color-obsidian-soft: #1b1b22;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #eceae4;
+  --color-alabaster: #f6f5f1;
+  --color-stone: #eceae4;
+  --color-crimson: #c81e27;
+  --color-crimson-bright: #df2933;
+  --color-crimson-deep: #3d0002;
+  --color-platinum: #121216;
+  --color-silver: #52525e;
+  --color-muted: #70707c;
+  --color-whatsapp: #25d366;
+
+  --font-sans: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+  --font-serif: var(--font-dm-serif), "DM Serif Display", Georgia, serif;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  color-scheme: light;
+  --bg: #f6f5f1;
+  --fg: #121216;
+  --border-subtle: rgba(18, 18, 22, 0.09);
+  --border-crimson: rgba(200, 30, 39, 0.38);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f6f5f1;
+  color: #121216;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f6f5f1;
+  color: #121216;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Crisp light architectural glass surface */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.94), rgba(246, 245, 241, 0.92));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(18, 18, 22, 0.09);
+  box-shadow: 0 22px 60px -30px rgba(18, 18, 22, 0.14);
+}
+
+.glass-panel-hover {
+  transition: border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(200, 30, 39, 0.38);
+  box-shadow: 0 24px 55px -24px rgba(200, 30, 39, 0.18);
+}
+
+/* Subtle crimson glow backdrop */
+.crimson-halo {
+  background: radial-gradient(circle, rgba(200, 30, 39, 0.14) 0%, rgba(200, 30, 39, 0.03) 45%, transparent 72%);
+}
+
+/* Smooth infinite marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle pulse ring for WhatsApp button */
+@keyframes whatsapp-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.animate-wa-pulse {
+  animation: whatsapp-pulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eceae4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c8c5bc;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c81e27;
+}
+
+::selection {
+  background-color: #c81e27;
+  color: #ffffff;
 }
