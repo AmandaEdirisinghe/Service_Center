@@ -74,7 +74,7 @@ export function GalleryGrid() {
               sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover transition duration-700 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#08080a]/90 via-[#08080a]/20 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0b0b0f]/68 via-[#0b0b0f]/10 to-transparent" />
             <div className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full border border-white/25 bg-black/50 text-white opacity-0 backdrop-blur-md transition group-hover:opacity-100">
               <Expand className="h-4 w-4" />
             </div>

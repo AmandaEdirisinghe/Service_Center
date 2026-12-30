@@ -53,8 +53,8 @@ export function HomeClient() {
                 sizes="100vw"
                 className="object-cover object-[74%_center] lg:object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#0a0a0c]/95 via-[#0a0a0c]/78 to-[#0a0a0c]/22" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0c]/88 via-transparent to-[#0a0a0c]/25" />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#0d0d12]/80 via-[#0d0d12]/42 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0d0d12]/62 via-transparent to-transparent" />
             </motion.div>
 
             <div className="relative z-10 flex min-h-[580px] flex-col justify-between p-7 sm:p-12 lg:min-h-[650px] lg:p-16">
@@ -194,7 +194,7 @@ export function HomeClient() {
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover transition duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/22 via-transparent to-transparent" />
                   <div className="absolute top-4 left-4 flex items-center gap-2 rounded-full border border-white/25 bg-[#121216]/75 px-3 py-1 backdrop-blur-md">
                     <span className="font-[family-name:var(--font-space-grotesk)] text-[11px] font-bold text-[#ff5e66]">
                       {svc.code}
@@ -289,7 +289,7 @@ export function HomeClient() {
                     className="object-cover"
                   />
                 </div>
-                <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
                 <div className="absolute right-5 bottom-5 left-5 flex flex-wrap items-center gap-3">
                   <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-black/65 px-3.5 py-1.5 text-xs text-white backdrop-blur-md">
                     <Coffee className="h-3.5 w-3.5 text-[#ff5e66]" />
@@ -403,7 +403,7 @@ export function HomeClient() {
                 sizes="100vw"
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#0a0a0c]/95 via-[#0a0a0c]/86 to-[#3d0002]/55" />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#0d0d12]/82 via-[#0d0d12]/52 to-[#3d0002]/25" />
             </div>
 
             <div className="relative z-10 flex flex-col justify-between gap-8 p-8 sm:p-12 lg:flex-row lg:items-center lg:p-16">

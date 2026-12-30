@@ -74,7 +74,7 @@ export default function ServicesPage() {
                     sizes="(max-width: 1024px) 100vw, 42vw"
                     className="object-cover"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/22 via-transparent to-transparent" />
                   <span className="absolute top-5 left-5 rounded-full border border-white/25 bg-[#121216]/75 px-3 py-1 font-[family-name:var(--font-space-grotesk)] text-xs font-bold text-[#ff5e66] backdrop-blur-md">
                     {svc.code} · {svc.categoryLabel}
                   </span>
